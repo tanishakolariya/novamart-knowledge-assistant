@@ -1,0 +1,4 @@
+product,warehouse_id,warehouse_name,valid_from,valid_to,source
+NovaPhone 12,WH-BLR,Bengaluru Hub,2025-01-01,,WMS-EXPORT-2025-07
+NovaPower 20K,WH-PUN,Pune Hub,2024-06-01,2025-05-31,WMS-EXPORT-2025-07
+NovaPower 20K,WH-BLR,Bengaluru Hub,2025-06-01,,WMS-EXPORT-2025-07

@@ -1,0 +1,8 @@
+order_id,customer_id,customer_name,product,order_date
+ORD-1001,CUS-01,Asha Rao,NovaPhone 12,2025-04-12
+ORD-1002,CUS-02,Vikram Shah,NovaBook Air 14,2025-05-02
+ORD-1003,CUS-03,Meera Iyer,NovaPower 20K,2025-06-18
+ORD-1004,CUS-04,Rahul Verma,NovaWatch S,2025-05-20
+ORD-1005,CUS-05,Fatima Khan,NovaWatch S,2025-01-15
+ORD-1006,CUS-06,Arjun Nair,NovaPhone 12,2024-12-01
+ORD-1007,CUS-07,Sneha Patil,NovaPower 20K,2025-07-03

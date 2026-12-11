@@ -1,0 +1,7 @@
+product,component_id,valid_from,valid_to,source
+NovaPhone 12,CMP-01,2025-01-01,,BOM-2025-PH12
+NovaPower 20K,CMP-01,2024-06-01,,BOM-2024-PB20
+NovaWatch S,CMP-01,2023-05-01,2025-02-28,BOM-2023-WS
+NovaWatch S,CMP-02,2025-03-01,,BOM-2025-WS
+NovaBook Air 14,CMP-03,2024-01-01,,BOM-2024-NBA
+NovaBook Air 14,CMP-04,2024-01-01,,BOM-2024-NBA

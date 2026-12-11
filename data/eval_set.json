@@ -1,0 +1,22 @@
+[
+  {"id": "Q1", "question": "How many days do I have to return a laptop?", "relevant_docs": ["POL-REFUND-v2"], "expected_answer_contains": ["15 days"]},
+  {"id": "Q2", "question": "How long does it take to get my money back after a refund?", "relevant_docs": ["POL-REFUND-v2"], "expected_answer_contains": ["5 business days"]},
+  {"id": "Q3", "question": "Is shipping free for an order of 1200 rupees?", "relevant_docs": ["POL-SHIP"], "expected_answer_contains": ["999"]},
+  {"id": "Q4", "question": "How long is the battery warranty?", "relevant_docs": ["POL-WARRANTY"], "expected_answer_contains": ["6 months"]},
+  {"id": "Q5", "question": "Which supplier made the recalled battery cells?", "relevant_docs": ["NOTICE-RECALL-2025-03"], "expected_answer_contains": ["VoltCell"]},
+  {"id": "Q6", "question": "My power bank is recalled, can I still get a refund after 2 months?", "relevant_docs": ["POL-REFUND-v2", "NOTICE-RECALL-2025-03"], "expected_answer_contains": ["no time limit"]},
+  {"id": "Q7", "question": "How long is the password reset link valid?", "relevant_docs": ["FAQ-SECURITY"], "expected_answer_contains": ["15 minutes"]},
+  {"id": "Q8", "question": "What is the restocking fee on opened electronics?", "relevant_docs": ["POL-REFUND-v2"], "expected_answer_contains": ["10%"]},
+  {"id": "Q9", "question": "Does NovaMart sell gift cards?", "relevant_docs": [], "expected_answer_contains": ["ABSTAIN"]},
+  {"id": "Q10", "question": "How much does express delivery cost?", "relevant_docs": ["POL-SHIP"], "expected_answer_contains": ["149"]},
+  {"id":"Q11","question":"What is the price of the NovaBook Air 14?","relevant_docs":["CAT-PRODUCTS"],"expected_answer_contains":["64,999"]},
+  {"id":"Q12","question":"How much RAM does the NovaBook Air 14 have?","relevant_docs":["CAT-PRODUCTS"],"expected_answer_contains":["16 GB"]},
+  {"id":"Q13","question":"What is the battery capacity of the NovaPhone 12?","relevant_docs":["CAT-PRODUCTS"],"expected_answer_contains":["5000 mAh"]},
+  {"id":"Q14","question":"How long does the NovaWatch S battery last?","relevant_docs":["CAT-PRODUCTS"],"expected_answer_contains":["7-day"]},
+  {"id":"Q15","question":"How long does standard delivery take?","relevant_docs":["POL-SHIP"],"expected_answer_contains":["3 to 5 business days"]},
+  {"id":"Q16","question":"What should I do if my parcel is marked delivered but I haven't received it?","relevant_docs":["POL-SHIP"],"expected_answer_contains":["48 hours"]},
+  {"id":"Q17","question":"Does the warranty cover water damage?","relevant_docs":["POL-WARRANTY"],"expected_answer_contains":["water damage"]},
+  {"id":"Q18","question":"How can I submit a warranty claim?","relevant_docs":["POL-WARRANTY"],"expected_answer_contains":["Report a problem"]},
+  {"id":"Q19","question":"Which methods are supported for two-factor authentication?","relevant_docs":["FAQ-SECURITY"],"expected_answer_contains":["sms", "authenticator app"]},
+  {"id":"Q20","question":"Will NovaMart ask customers for their password or OTP over the phone?","relevant_docs":["FAQ-SECURITY"],"expected_answer_contains":["never"]}
+]
